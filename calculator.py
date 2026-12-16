@@ -11,7 +11,8 @@ def divide(a, b):
     if b == 0:
         return "Cannot divide by zero"
     return a / b
-
+def square(a):
+    return a * a
 
 print("Welcome to Python Calculator!")
 
@@ -22,3 +23,4 @@ print("Addition:", add(num1, num2))
 print("Subtraction:", subtract(num1, num2))
 print("Multiplication:", multiply(num1, num2))
 print("Division:", divide(num1, num2))
+print("Square:", square(num1))
